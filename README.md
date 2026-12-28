@@ -9,18 +9,11 @@
     </a> -->
     <img src="https://metrics.lecoq.io/DooPal2000" width="94%" />    
     <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=DooPal2000&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF" width=94%/>
+        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DooPal2000&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF" width=94%/>
     </a>
 </div>
 <br><br>
 
-<!-- <div align="left">
-    🦒 안녕하세요. 김경엽입니다. 24년 기준 재직 중입니다. <br><br>
-    🦒 꾸준히 성장하는 개발자가 되는 것이 목표입니다. <br><br>
-    🦒 저는 기계공학과를 졸업했고, 그 당시부터 교양으로 프로그래밍을 시작했습니다.<br><br>
-    🦒 컴퓨터공학 학사학위를 취득 완료하였습니다.<br><br>    
-</div>
- -->
 <br><br><br><br>
 **🌟 FrontEnd**
 <div align="center">
@@ -66,23 +59,3 @@
     <img src="https://img.shields.io/badge/java-%23007396.svg?&style=for-the-badge&logo=java&logoColor=white" />    
     <img src="https://img.shields.io/badge/spring-%236DB33F.svg?&style=for-the-badge&logo=spring&logoColor=white" />
 </div>
-
-
-
-
-<!--
-
-**DooPal2000/DooPal2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
